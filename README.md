@@ -1,4 +1,5 @@
-<img width="936" height="936" alt="LOGO" src="https://github.com/user-attachments/assets/03a5923d-6f63-433f-ae6d-95405713fdf8" />
+<img width="374" height="374" alt="LOGO1" src="https://github.com/user-attachments/assets/7c74bb5c-e9eb-4024-aecf-673ff65339a3" />
+
 
 
 # The-Opus-Cleaner-Hi-Fi
