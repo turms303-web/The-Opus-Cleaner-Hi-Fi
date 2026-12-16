@@ -1,4 +1,4 @@
-<img width="374" height="374" alt="Logo" src="https://github.com/user-attachments/assets/b708d403-0bd6-41a0-93da-648c6818f0a3" />
+<img width="150" height="150" alt="Opus" src="https://github.com/user-attachments/assets/1ea5a198-d440-4b9c-a012-8811e4e9c250" />
 
 
 🎧 The-Opus-Cleaner-Hi-Fi
