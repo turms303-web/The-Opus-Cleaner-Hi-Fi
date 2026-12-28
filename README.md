@@ -1,4 +1,4 @@
-<img width="1024" height="1024" alt="image_36a540f7" src="https://github.com/user-attachments/assets/19883f76-8fb9-45f3-97b4-54b04de0e905" />
+<img width="220" height="220" alt="image_36a540f7" src="https://github.com/user-attachments/assets/19883f76-8fb9-45f3-97b4-54b04de0e905" />
 
 
 🎧 The-Opus-Cleaner-Hi-Fi
