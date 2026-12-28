@@ -2,6 +2,12 @@
 
 
 🎧 The-Opus-Cleaner-Hi-Fi
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-Lossless%20Bitstream-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![Codec](https://img.shields.io/badge/Codec-Opus%20%7C%20EBU%20R128-F26711?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+
 ================================================================================
 
 The-Opus-Cleaner-Hi-Fi è un'utility grafica (GUI) sviluppata in Python/Tkinter progettata per la pulizia radicale e lossless (senza ricodifica) dei file audio nel formato .opus.
